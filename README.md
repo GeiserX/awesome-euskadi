@@ -2,6 +2,7 @@
   <img src="docs/images/banner.svg" alt="Awesome Euskadi">
   <br><br>
   <a href="https://awesome.re"><img src="https://awesome.re/badge-flat.svg" alt="Awesome"></a>
+  <a href="https://owndata.club/projects/awesome-lists/"><img src="https://owndata.club/assets/badge/member.svg" alt="Miembro de OwnDataClub"></a>
   <br><br>
   <p>Una selección de software open source que da soporte específico a Euskadi, sus municipios, universidades e instituciones.</p>
   <p>Búscalos en <a href="https://geiserx.github.io/awesome-euskadi/">geiserx.github.io/awesome-euskadi</a>.</p>
