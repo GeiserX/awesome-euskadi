@@ -58,6 +58,6 @@ hide:
 
 --8<-- "README.md:lista"
 
-## Apoya este proyecto
+## Herramientas y descuentos útiles
 
-Awesome Euskadi es gratuita y la mantiene una sola persona. Las ofertas de alojamiento, CashPilot y las formas de apoyo directo están en [Apoya este proyecto](support.md).
+Alojamiento con descuento para publicar tu propio proyecto sobre Euskadi y otras herramientas del mismo autor: consulta [Herramientas y descuentos](tools.md).
